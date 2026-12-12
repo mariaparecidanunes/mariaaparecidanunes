@@ -11,4 +11,4 @@ Habilidade e Ferramentas
 - Controle de Versão: Git e Github
 
 #### Contato
-**Linkedln:**
+**Linkedln:** [https://www.linkedin.com/in/maria-nunes-26484131a?utm_source=share_via&utm_content=profile&utm_medium=member_android]
