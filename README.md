@@ -1,5 +1,4 @@
 Olá! Eu sou a Maria Aparecida
-
 Estudante do 2° período de Engenharia de Software, com foco em Ddados, Automação e Inteligência Artificial, com foco em higienização de dados, qualidade de informação e governança para agentes de IA.
 
 o que estou contruindo:
